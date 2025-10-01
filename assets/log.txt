@@ -1,0 +1,16 @@
+2025-10-01T11:49:37.211550798 [INFO] Potion added to inventory.
+2025-10-01T11:49:37.236706774 [INFO] Bomb added to inventory.
+2025-10-01T11:49:46.231534132 [COMBAT] Danielius takes 10 damage (HP: 40/100)
+2025-10-01T11:49:46.232329089 [COMBAT] Danielius growls in pain after taking damage!
+2025-10-01T11:49:46.233581748 [COMBAT] Arthur takes 5 damage (HP: 95/100)
+2025-10-01T11:49:47.068623740 [COMBAT] Danielius takes 10 damage (HP: 30/100)
+2025-10-01T11:49:47.068743759 [COMBAT] Danielius growls in pain after taking damage!
+2025-10-01T11:49:47.069008073 [COMBAT] Arthur takes 5 damage (HP: 90/100)
+2025-10-01T11:49:47.845711246 [COMBAT] Danielius takes 10 damage (HP: 20/100)
+2025-10-01T11:49:47.845887192 [COMBAT] Danielius growls in pain after taking damage!
+2025-10-01T11:49:47.846259382 [COMBAT] Arthur takes 5 damage (HP: 85/100)
+2025-10-01T11:49:48.595778189 [COMBAT] Danielius takes 10 damage (HP: 10/100)
+2025-10-01T11:49:48.595895442 [COMBAT] Danielius growls in pain after taking damage!
+2025-10-01T11:49:48.596098469 [COMBAT] Arthur takes 5 damage (HP: 80/100)
+2025-10-01T11:49:49.393674430 [COMBAT] Danielius takes 10 damage (HP: 0/100)
+2025-10-01T11:49:49.393824486 [COMBAT] Danielius growls in pain after taking damage!

@@ -1,0 +1,26 @@
+2025-10-01T11:49:46.196067764 [COMBAT] Arthur attacks Danielius for 10 damage
+2025-10-01T11:49:46.232970231 [COMBAT] Danielius attacks Arthur for 5 damage
+2025-10-01T11:49:46.238736860 [INFO] Arthur has now 95 HP
+2025-10-01T11:49:46.239197739 [INFO] Danielius has now 40 HP
+2025-10-01T11:49:46.239423970 [INFO] ------
+2025-10-01T11:49:47.068157822 [COMBAT] Arthur attacks Danielius for 10 damage
+2025-10-01T11:49:47.068846936 [COMBAT] Danielius attacks Arthur for 5 damage
+2025-10-01T11:49:47.069186243 [INFO] Arthur has now 90 HP
+2025-10-01T11:49:47.069332262 [INFO] Danielius has now 30 HP
+2025-10-01T11:49:47.069442572 [INFO] ------
+2025-10-01T11:49:47.845207606 [COMBAT] Arthur attacks Danielius for 10 damage
+2025-10-01T11:49:47.846054601 [COMBAT] Danielius attacks Arthur for 5 damage
+2025-10-01T11:49:47.846413726 [INFO] Arthur has now 85 HP
+2025-10-01T11:49:47.846570795 [INFO] Danielius has now 20 HP
+2025-10-01T11:49:47.846708228 [INFO] ------
+2025-10-01T11:49:48.595250923 [COMBAT] Arthur attacks Danielius for 10 damage
+2025-10-01T11:49:48.596003508 [COMBAT] Danielius attacks Arthur for 5 damage
+2025-10-01T11:49:48.596193731 [INFO] Arthur has now 80 HP
+2025-10-01T11:49:48.596288782 [INFO] Danielius has now 10 HP
+2025-10-01T11:49:48.596363435 [INFO] ------
+2025-10-01T11:49:49.393197991 [COMBAT] Arthur attacks Danielius for 10 damage
+2025-10-01T11:49:49.393949695 [INFO] Arthur has now 80 HP
+2025-10-01T11:49:49.394077118 [INFO] Danielius has now 0 HP
+2025-10-01T11:49:49.394225240 [INFO] ------
+2025-10-01T11:49:49.394586339 [COMBAT] Arthur won the battle!
+2025-10-01T11:49:49.395655187 [INFO] === Combat log ===
